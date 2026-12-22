@@ -4,8 +4,6 @@ Ein Lagerroboter soll den Weg zum Ziel lernen, darf dafür aber nicht selbst fah
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-logdaten-lernen-demo.streamlit.app/)** · [GitHub](https://github.com/sebastianhanisch-net/logdaten-lernen-demo)
 
-*Hinweis: Die Live-Adresse gilt erst nach dem Deploy der App; bis dahin führt sie ins Leere.*
-
 Teil der Reihe „Offline-Reinforcement-Learning“: [Die Lücke in den Logdaten](https://github.com/sebastianhanisch-net/abdeckungsluecke-demo), [Misstrauen gegen Lücken](https://github.com/sebastianhanisch-net/pessimismus-offline-demo), [Eine Politik prüfen, ohne sie zu fahren](https://github.com/sebastianhanisch-net/politik-ohne-test-demo) und [Kopieren oder die Belohnung lesen?](https://github.com/sebastianhanisch-net/datenqualitaet-offline-demo).
 
 ## Was man sieht
