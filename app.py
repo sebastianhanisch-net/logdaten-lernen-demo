@@ -59,6 +59,21 @@ with st.container(key="kopf"):
     st.title("📒 Aus Logdaten lernen: wo die Daten fehlen, fehlt auch das Urteil")
 st.markdown(T.INTRO)
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/logdaten-lernen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Lagerroboter soll den Weg zum Ziel lernen, darf aber nicht selbst fahren. Er hat nur das Fahrtenbuch früherer Fahrten und zählt darin, wohin jede Richtung geführt hat.
+
+Für Richtungen, die nie im Buch stehen, weiß er nichts. Er setzt dort eine Null an, und das kann besser aussehen als alles, was er kennt.
+
+Deshalb zählt nicht nur, wie dick das Buch ist, sondern wer es geschrieben hat: Wichtig ist, ob es die Stellen beschreibt, an die der Roboter später selbst gerät.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/logdaten-lernen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert die Demo", expanded=True):
     st.markdown(T.aufbau())
 
@@ -175,6 +190,23 @@ with st.expander("🚧 Wo die Annahmen enden"):
     st.markdown(T.GRENZEN)
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/logdaten-lernen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind Logdaten $D$ aus Übergängen: Zelle, Richtung, Belohnung, nächste Zelle. Gesucht ist eine Policy, also je Zelle eine Richtung, die vom Start aus möglichst viel Belohnung sammelt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $n(s,a)$ | Zahl der Einträge zur Richtung $a$ in Zelle $s$ |
+| $\hat P, \hat r$ | Anteil der Folgezellen und mittlere Belohnung aus den Einträgen |
+| $q_0 = 0$ | Startwert der Paare ohne Eintrag |
+| gap | 0 = so gut wie der beste Weg, 1 = so schlecht wie zufällige Fahrten |
+| $X$ | Wahrscheinlichkeit im Zählmodell, dass die Policy ein Paar ohne Eintrag wählt, bevor sie das Ziel erreicht |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/logdaten-lernen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.MATHE)
 
 st.markdown("---")
