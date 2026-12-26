@@ -62,7 +62,7 @@ Ein Gang mit drei Zellen und dem Ziel dahinter (ohne Rutschen, Abzinsung 0,9, je
 
 Ein Lerner (Batch-Q, Startwert 0), eine Belohnung, ein Vehikel, feste Datenschreiber; einzelne Höhen hängen an Labyrinth und Datenziehung; von L, X und Rückstand lässt sich nur X ohne das wahre Labyrinth berechnen. Die Rangkorrelationen sind Rangordnungen, keine Wirkungen (L und X messen die gelernte Policy mit). Die Ursache der Fälle mit X = 0 und großem Rückstand ist nicht untersucht.
 
-Literatur (nur Kurzfassungen oder Teile gelesen, vor Verwendung am Original prüfen): Ernst, Geurts, Wehenkel (2005, JMLR 6); Fujimoto, Meger, Precup (2019, ICML); Levine, Kumar, Tucker, Fu (2020); Jin, Yang, Wang (2021); Rashidinejad und Ko-Autoren (2021).
+Literatur: Ernst, Geurts, Wehenkel (2005, JMLR 6, Abschnitt 3: Fitted Q Iteration); Fujimoto, Meger, Precup (2019, ICML, Abschnitt 4.1: Extrapolationsfehler); Levine, Kumar, Tucker, Fu (2020, Abschnitt 2.4: distributional shift); Jin, Yang, Wang (2021, Korollar 4.5: Abdeckung der Fahrten der optimalen Policy, lineare MDPs); Rashidinejad und Ko-Autoren (2021, Definition 1: Konzentrierbarkeit).
 
 ## Lokal starten
 

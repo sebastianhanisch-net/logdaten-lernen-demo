@@ -159,14 +159,14 @@ in Zelle 0 an der Wand stehen, ihr Rückstand ist 3457/2457 = 1,41. Zählen unbe
 
 
 LITERATUR = """
-**Einordnung in die Literatur** (nur Kurzfassungen oder Teile gelesen; Sätze und Voraussetzungen vor Verwendung am Original prüfen):
+**Einordnung in die Literatur:**
 
-* Ernst, Geurts und Wehenkel (2005, *JMLR* 6, 503–556) beschreiben **Fitted Q Iteration** als Folge überwachter Regressionsaufgaben auf gespeicherten Übergängen.
-* Fujimoto, Meger und Precup (2019, *ICML*) zeigen den **Extrapolationsfehler**: auch im Tabellenfall lernt Q-Learning auf festen Daten den Wert eines Ersatz-Labyrinths aus den Zählungen.
-* Levine, Kumar, Tucker und Fu (2020, Übersichtsarbeit) nennen die **Verteilungsverschiebung** als Kernschwierigkeit des Lernens aus festen Daten.
-* Jin, Yang und Wang (2021) begrenzen den Verlust eines **pessimistischen** Verfahrens durch die Abdeckung der Fahrten der **optimalen** Policy (lineare Modelle). Das ist verwandt mit,
+* Ernst, Geurts und Wehenkel (2005, *JMLR* 6, 503–556; Abschnitt 3) beschreiben **Fitted Q Iteration** als Folge überwachter Regressionsaufgaben auf gespeicherten Übergängen.
+* Fujimoto, Meger und Precup (2019, *ICML*; Abschnitt 4.1, Satz 1) zeigen den **Extrapolationsfehler**: auch im Tabellenfall lernt Q-Learning auf festen Daten den Wert eines Ersatz-MDP aus den Zählungen (hier: eines Ersatz-Labyrinths).
+* Levine, Kumar, Tucker und Fu (2020, Übersichtsarbeit; Abschnitt 2.4) nennen die **Verteilungsverschiebung** (distributional shift) als eine zentrale Schwierigkeit des Lernens aus festen Daten.
+* Jin, Yang und Wang (2021; Korollar 4.5) begrenzen den Verlust eines **pessimistischen** Verfahrens durch die Abdeckung der Fahrten der **optimalen** Policy (lineare MDPs). Das ist verwandt mit,
   aber nicht dasselbe wie die Lücke auf dem Weg der **gelernten** Policy, die hier gemessen wird.
-* Rashidinejad und Ko-Autoren (2021) benutzen als Maß der Abdeckung eine **Konzentrierbarkeit**; „Abdeckung“ heißt hier dagegen nur der Anteil belegter Paare.
+* Rashidinejad und Ko-Autoren (2021; Definition 1) benutzen als Maß der Abdeckung eine **Konzentrierbarkeit**; „Abdeckung“ heißt hier dagegen nur der Anteil belegter Paare.
 """
 
 
